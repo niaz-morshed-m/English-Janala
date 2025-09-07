@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>English Janala | Best Vocabulary Learning Platform</title>
+
+    <!-- favIcon -->
+    <link rel="shortcut icon" href="./assets/logo.png" type="image/x-icon" />
+
+    <!-- fontAwesome kit -->
+    <script
+      src="https://kit.fontawesome.com/e841b61479.js"
+      crossorigin="anonymous"
+    ></script>
+
+    <!-- Tailwind and Daisyui -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/daisyui@5"
+      rel="stylesheet"
+      type="text/css"
+    />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+    <!-- fonts -->
+     <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@300;400;500;600;700&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+
+<!-- stylesheet -->
+ <link rel="stylesheet" href="./style/style.css">
+  </head>
+  <body>
+    <head>
+        <div class="navbar bg-[#badeff42] shadow-sm">
+  <div class="navbar-start">
+    <div class="dropdown">
+      <div tabindex="0" role="button" class="btn btn-ghost lg:hidden">
+        <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor"> <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h8m-8 6h16" /> </svg>
+      </div>
+      <ul
+        tabindex="0"
+        class="menu menu-sm dropdown-content bg-base-100 rounded-box z-1 mt-3 w-52 p-2 shadow">
+         <li>
+        <a href="" class="btn"><i class="fa-solid fa-circle-question"></i> FAQ</a>
+      </li>
+      <li>
+        <a href="" class="btn"><i class="fa-solid fa-book-open"></i> Learn</a>
+      </li>
+      <li>
+        <a href="" class="btn"><i class="fa-solid fa-arrow-right-from-bracket"></i> Log Out</a>
+      </li>
+      </ul>
+    </div>
+    <div class="btn btn-ghost text-xl">
+        <p class="font-semibold">English</p>
+        <img src="./assets/logo.png" alt="">
+        <p class="font-bangla">জানালা</p>
+    </div>
+  </div>
+  <div class="navbar-end hidden lg:flex">
+    <ul class="menu menu-horizontal px-1 space-x-3">
+      <li>
+        <a href="" class="btn btn-outline btn-primary"><i class="fa-solid fa-circle-question"></i> FAQ</a>
+      </li>
+      <li>
+        <a href="" class="btn btn-outline btn-primary"><i class="fa-solid fa-book-open"></i> Learn</a>
+      </li>
+      <li>
+        <a href="" class="btn btn-outline btn-primary"><i class="fa-solid fa-arrow-right-from-bracket"></i> Log Out</a>
+      </li>
+    </ul>
+  </div>
+  
+</div>
+    </head>
+
+    <section class="w-11/12 mx-auto flex md:flex-row flex-col-reverse justify-between items-center gap-16 p-4">
+        <div class="flex-1 text-center md:text-left">
+            <p class="text-4xl font-bold mb-5">
+                <span class="text-[#00BCFF]">English</span> is Easy
+            </p>
+            <p class="font-bangla font-medium text-xl">আজ থেকেই আপনার ভাষা শেখার যাত্রা শুরু করুন। আপনি যদি নতুন হন অথবা আপনার দক্ষতা বাড়াতে চান, আমাদের Interactive Lessons আপনাকে নিয়ে যাবে অন্য একটি Level এ</p>
+        </div>
+
+        <div class="flex-1">
+            <img src="./assets/hero-student.png" alt="">
+        </div>
+    </section>
+    <section class="mt-11 w-11/12 mx-auto">
+     <p class="text-3xl font-bold mb-9 text-center">
+                <span class="text-[#00BCFF]">Let's</span> Learn Vocabularies 
+            </p>
+
+            <div id="level-container" class="flex items-center gap-5 justify-center flex-wrap">
+              
+            </div>
+    </section>
+    <section class="mt-7 w-11/12 mx-auto flex items-center justify-center">
+      <div class="join">
+  <div>
+    <label class="input validator join-item">
+      
+      <input id="input" type="text" placeholder="Search your word" required />
+    </label>
+   
+  </div>
+  <button id="search-btn" class="btn join-item btn-primary">Search</button>
+</div>
+    </section>
+
+<section id="loading" class="mt-7 w-11/12 mx-auto p-6 flex items-center justify-center hidden">
+  <span class="loading loading-bars loading-xl"></span>
+</section>
+    <section id="words-container" class="mt-7 w-11/12 mx-auto p-6 bg-[#79716b30] rounded-md grid md:grid-cols-3 gap-3 grid-cols-1 mb-16">
+      
+     
+    <div class="col-span-3 space-y-5">
+      <p class="text-[#79716B] font-bangla text-center">আপনি এখনো কোন Lesson Select করেন নি</p>
+      <p class="font-bangla font-medium text-3xl text-center">একটি Lesson Select করুন।</p>
+     
+    </div>
+    </section>
+    <!-- Open the modal using ID.showModal() method -->
+
+<dialog id="my_modal_5" class="modal modal-bottom sm:modal-middle p-4">
+  <div class="modal-box">
+  <div id="details-parent" class="space-y-8  shadow-sm rounded-sm m-2 p-6">
+
+  </div>
+    <div class="modal-action">
+      <form method="dialog">
+        <!-- if there is a button in form, it will close the modal -->
+        <button class="btn btn-primary">Complete Learning</button>
+      </form>
+    </div>
+  </div>
+</dialog>
+<footer class="w-full bg-[#EDF6FF] flex justify-between items-center p-16">
+  <div class="space-y-2">
+    <div class="btn btn-ghost text-xl ml-[-16px]">
+        <p class="font-semibold">English</p>
+        <img src="./assets/logo.png" alt="">
+        <p class="font-bangla">জানালা</p>
+    </div>
+    <p class="text-xl font-medium text-[#546A7F] font-bangla">ইংরেজি শিখুন সহজে</p>
+  <p class="text-[#546A7F]">Providing ED-Tech Applications since 2025</p>
+  </div>
+
+  <div>
+    <p>Follow us</p>
+    <div class="flex items-center gap-4 space-y-2">
+      <img src="./assets/fb-thumb.png" alt="">
+      <img src="./assets/github-thumb.png" alt="">
+      <img src="./assets/instagram-thumb.png" alt="">
+      <img src="./assets/youtube-thumb.png" alt="">
+    </div>
+  </div>
+</footer>
+    <script src="./script/index.js"></script>
+    <script src="./script/test.js"></script>
+  </body>
+</html>
